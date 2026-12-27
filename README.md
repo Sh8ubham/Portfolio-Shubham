@@ -4,7 +4,7 @@ A fast, terminal-inspired personal portfolio built with Next.js. No 3D models, n
 heavy animation engines — just a clean, performant site that gets straight to
 the point.
 
-**🔗 Live:** [your-deployed-url.vercel.app](https://your-deployed-url.vercel.app)
+**🔗 Live:** [portfolio-shubham-flame.vercel.app](https://portfolio-shubham-flame.vercel.app)
 **📄 Resume:** [/resume.pdf](./public/resume.pdf)
 
 ---
@@ -37,8 +37,8 @@ the point.
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/Sh8ubham/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Sh8ubham/Portfolio-Shubham.git
+cd Portfolio-Shubham
 npm install
 npm run dev
 ```
@@ -49,7 +49,7 @@ Open [http://localhost:3000](http://localhost:3000) to view it locally.
 
 - Email: krshubham0801@gmail.com
 - GitHub: [github.com/Sh8ubham](https://github.com/Sh8ubham)
-- LinkedIn: [linkedin.com/in/kumar-shubham](https://linkedin.com/in/kumar-shubham)
+- LinkedIn: [linkedin.com/in/kumar-shubham-232b6331a](https://linkedin.com/in/kumar-shubham-232b6331a)
 
 ---
 
