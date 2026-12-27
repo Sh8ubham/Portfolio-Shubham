@@ -9,7 +9,7 @@ const contactInfo = [
   { label: "status", value: "open to internships & full-time roles · 2026", accent: true },
   { label: "stack", value: "TS / Next.js / Python / PostgreSQL", accent: false },
   { label: "github", value: "Sh8ubham", href: "https://github.com/Sh8ubham", accent: false },
-  { label: "linkedin", value: "kumar-shubham", href: "https://linkedin.com/in/kumar-shubham", accent: false },
+  { label: "linkedin", value: "kumar-shubham-232b6331a", href: "https://linkedin.com/in/kumar-shubham-232b6331a", accent: false },
 ];
 
 export default function Contact() {
@@ -189,7 +189,7 @@ export default function Contact() {
                 github
               </a>
               <a
-                href="https://linkedin.com/in/kumar-shubham"
+                href="https://linkedin.com/in/kumar-shubham-232b6331a"
                 className="hover:text-accent transition-colors"
               >
                 linkedin

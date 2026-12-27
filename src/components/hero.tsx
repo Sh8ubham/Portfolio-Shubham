@@ -136,7 +136,7 @@ export default function Hero() {
 
                 {/* LinkedIn */}
                 <a
-                  href="https://linkedin.com/in/kumar-shubham"
+                  href="https://linkedin.com/in/kumar-shubham-232b6331a"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
