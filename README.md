@@ -1,58 +1,24 @@
-# Kumar Shubham — Portfolio
+# Kumar Shubham's portfolio
 
-A fast, terminal-inspired personal portfolio built with Next.js. No 3D models, no
-heavy animation engines — just a clean, performant site that gets straight to
-the point.
+Six live projects that each take a number that looks good and check how much of it holds up.
 
-**🔗 Live:** [portfolio-shubham-flame.vercel.app](https://portfolio-shubham-flame.vercel.app)
-**📄 Resume:** [/resume.pdf](./public/resume.pdf)
+**Live site:** https://portfolio-shubham-flame.vercel.app
 
----
+## Projects
 
-## ✨ Features
-
-- Terminal/CLI-inspired design with monospace accents
-- Interactive "Ask Me Anything" widget for quick Q&A about my background
-- Animated typewriter intro
-- Featured project case studies (problem → approach → outcome)
-- Fully responsive, dark-mode-only, optimized for fast load times
-
-## 🛠️ Tech Stack
-
-- **Framework:** Next.js (App Router) + TypeScript
-- **Styling:** Tailwind CSS
-- **Animation:** Framer Motion
-- **Deployment:** Vercel
-
-## 📂 Featured Projects
-
-| Project | Description | Tech |
+| Project | What it does | Code |
 |---|---|---|
-| **AtomQuest** | Role-based goal-tracking portal with audit logging and database-level data isolation | Next.js, Supabase, PostgreSQL |
-| **CricScope** | IPL match outcome predictor, 81.1% cross-validation accuracy across all 10 franchises | Python, Pandas, Scikit-learn |
-| **Realtime Chatroom** | Ephemeral, room-based chat infrastructure with end-to-end type safety | Next.js, TypeScript, Elysia, Redis |
-| **Agri Vision** | Raised weather-service test coverage from 79% to 98% | Python, Pytest |
-| **Hrishabh's Portfolio** | Personal portfolio website built end-to-end for a friend | Next.js, Tailwind CSS |
+| [Second Look](https://second-look-five-orpin.vercel.app) | Says whether to trust an A/B test result | [second-look](https://github.com/Sh8ubham/second-look) |
+| [Launch Gate](https://launch-gate-rosy.vercel.app) | Decides whether an AI feature is good enough to ship | [launch-gate](https://github.com/Sh8ubham/launch-gate) |
+| [Heavy Users](https://heavy-users.vercel.app) | Shows whether an AI plan survives its heaviest customers | [heavy-users](https://github.com/Sh8ubham/heavy-users) |
+| [Can we trust this test?](https://experiment-trust-audit.vercel.app) | Audits 27,614 real headline tests for a broken user split | [experiment-trust-audit](https://github.com/Sh8ubham/experiment-trust-audit) |
+| [The cost of peeking](https://cost-of-peeking.vercel.app) | Replays 78 ASOS experiments to show what stopping early costs | [cost-of-peeking](https://github.com/Sh8ubham/cost-of-peeking) |
+| [The activation moment](https://activation-moment.vercel.app) | Finds the early habit that best separates learners who stay | [activation-moment](https://github.com/Sh8ubham/activation-moment) |
 
-## 🚀 Getting Started
+## Run it
 
-```bash
-git clone https://github.com/Sh8ubham/Portfolio-Shubham.git
-cd Portfolio-Shubham
-npm install
-npm run dev
-```
+One HTML page with no build step and no dependencies to install. Run `python -m http.server` and open http://localhost:8000. Pushing to `main` updates the live site.
 
-Open [http://localhost:3000](http://localhost:3000) to view it locally.
+## How it was built
 
-## 📬 Contact
-
-- Email: krshubham0801@gmail.com
-- GitHub: [github.com/Sh8ubham](https://github.com/Sh8ubham)
-- LinkedIn: [linkedin.com/in/kumar-shubham-232b6331a](https://linkedin.com/in/kumar-shubham-232b6331a)
-
----
-
-<p align="center">
-  <sub>Built with Next.js & Tailwind CSS</sub>
-</p>
+Built with Claude Code. The test replayed at the top of the page is experiment `c74b98` from the [ASOS Digital Experiments Dataset](https://osf.io/64jsb/), CC BY 4.0.
