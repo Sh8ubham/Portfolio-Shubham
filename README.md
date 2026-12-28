@@ -15,10 +15,32 @@ Six live projects that each take a number that looks good and check how much of 
 | [The cost of peeking](https://cost-of-peeking.vercel.app) | Replays 78 ASOS experiments to show what stopping early costs | [cost-of-peeking](https://github.com/Sh8ubham/cost-of-peeking) |
 | [The activation moment](https://activation-moment.vercel.app) | Finds the early habit that best separates learners who stay | [activation-moment](https://github.com/Sh8ubham/activation-moment) |
 
+## The chatbot
+
+`~/ask-me.sh` answers questions about the projects and how to get in touch, using only the facts in `public/kb.js`.
+
+- **With a key:** `api/chat.js` asks [Gemma 4 26B](https://huggingface.co/google/gemma-4-26B-A4B-it), an open model, on Cloudflare Workers AI's free plan.
+- **Without a key, or when the daily limit runs out:** the page uses its own built-in answers.
+
+To turn the AI on, add these in Vercel and redeploy. Never commit them.
+
+| Variable | Value |
+|---|---|
+| `CLOUDFLARE_ACCOUNT_ID` | Your Cloudflare account ID |
+| `CLOUDFLARE_API_TOKEN` | A Workers AI token |
+| `CHAT_MODEL` | Optional: another Cloudflare model ID |
+
 ## Run it
 
-One HTML page with no build step and no dependencies to install. Run `python -m http.server` and open http://localhost:8000. Pushing to `main` updates the live site.
+You need Node 20 or later. There is nothing to install.
+
+```
+npm run dev
+npm test
+```
+
+`npm run dev` serves the site at http://localhost:8144. Pushing to `main` updates the live site.
 
 ## How it was built
 
-Built with Claude Code. The test replayed at the top of the page is experiment `c74b98` from the [ASOS Digital Experiments Dataset](https://osf.io/64jsb/), CC BY 4.0.
+Built with Claude Code. The test replayed on the page is experiment `c74b98` from the [ASOS Digital Experiments Dataset](https://osf.io/64jsb/), CC BY 4.0.

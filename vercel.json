@@ -2,6 +2,17 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "",
-  "outputDirectory": ".",
-  "redirects": [{ "source": "/resume.pdf", "destination": "/", "permanent": false }]
+  "outputDirectory": "public",
+  "functions": {
+    "api/chat.js": {
+      "maxDuration": 30
+    }
+  },
+  "redirects": [
+    {
+      "source": "/resume.pdf",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
 }
